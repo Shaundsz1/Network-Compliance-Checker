@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Sensitive Files
+device_inventory.yaml
+*_credentials.yaml
+
+# Reports (optional)
+reports/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db

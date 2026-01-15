@@ -1,0 +1,42 @@
+# Network Security Compliance Policy Rules
+
+compliance_policies:
+  
+  ntp_servers:
+    description: "NTP servers must be configured"
+    required_servers:
+      - "time.nist.gov"
+      - "pool.ntp.org"
+    severity: "high"
+    
+  logging:
+    description: "Syslog logging must be enabled"
+    required_server: "192.168.1.100"
+    severity: "high"
+    
+  ssh_version:
+    description: "SSH version 2 must be enforced"
+    required_version: "2"
+    severity: "critical"
+    
+  telnet:
+    description: "Telnet must be disabled"
+    allowed: false
+    severity: "critical"
+    
+  snmp:
+    description: "SNMP community strings must not be default"
+    forbidden_communities:
+      - "public"
+      - "private"
+    severity: "high"
+    
+  login_banner:
+    description: "Login banner must be configured"
+    required: true
+    severity: "medium"
+    
+  service_password_encryption:
+    description: "Password encryption must be enabled"
+    required: true
+    severity: "high"
